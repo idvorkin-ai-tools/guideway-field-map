@@ -69,3 +69,11 @@ footer{max-width:var(--maxw);margin:30px auto 0;padding:24px 22px 60px;color:var
   font-size:12.5px;font-family:"IBM Plex Mono";border-top:1px solid var(--line-soft)}
 footer a{color:var(--ink-dim)}
 :focus-visible{outline:2px solid var(--def);outline-offset:3px;border-radius:4px}
+
+/* small screens: the header wraps, a wide table scrolls inside itself, a long code word breaks */
+@media (max-width:1000px){
+  .bar-in{flex-wrap:wrap;row-gap:4px}
+  .bar .back{white-space:normal}
+  body{overflow-wrap:break-word}
+  main table{display:block;overflow-x:auto}
+}

@@ -424,7 +424,7 @@
       var sorted = rows.slice().sort(function(a,b){
         var va, vb;
         if(num){ va=parseFloat(a.getAttribute('data-'+k))||0; vb=parseFloat(b.getAttribute('data-'+k))||0; return asc?va-vb:vb-va; }
-        va=a.querySelector('td').textContent.trim().toLowerCase(); vb=b.querySelector('td').textContent.trim().toLowerCase();
+        va=a.cells[th.cellIndex].textContent.trim().toLowerCase(); vb=b.cells[th.cellIndex].textContent.trim().toLowerCase();
         return asc?va.localeCompare(vb):vb.localeCompare(va);
       });
       sorted.forEach(function(r){ tbody.appendChild(r); });
